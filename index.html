@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AgroCasanare Digital - Sabor del Llano</title>
+
+    <meta name="description"
+        content="Empresa agropecuaria de Yopal dedicada a la comercialización de carne, arroz y lácteos de alta calidad.">
+
+   
+    <link rel="stylesheet" href="estilos/estilos.css">
+    <link rel="icon" href="imagenes/images (1).jpg" type="image/png">
+   
+    <script src="el java/java.js" defer></script>
+</head>
+
+<body>
+
+    
+    <div id="mensajeBienvenida" class="bienvenida">
+        ¡Bienvenido a AgroCasanare Digital!
+    </div>
+
+    <header>
+
+        <div class="logo-container">
+            <img src="imagenes/images (1).jpg" alt="Logotipo AgroCasanare Digital" class="logo">
+
+            <h1>AgroCasanare Digital</h1>
+        </div>
+
+      
+        <button class="menu-toggle" aria-label="Abrir menú">
+            ☰
+        </button>
+
+       
+        <nav>
+            <ul class="menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#cotizador">Cotizador</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    
+    <main id="inicio">
+
+        
+        <section id="nosotros">
+
+            <article>
+                <h2>Sobre Nosotros</h2>
+
+                <p>
+                    AgroCasanare Digital es una empresa familiar ubicada en Yopal,
+                    Casanare, dedicada a la comercialización de productos derivados
+                    de la agricultura y la ganadería llanera.
+                </p>
+
+                <p>
+                    Nuestra misión es llevar productos frescos y de calidad
+                    a las familias colombianas, apoyando el desarrollo del
+                    sector agropecuario regional.
+                </p>
+            </article>
+
+        </section>
+
+        
+        <section id="productos">
+
+            <h2>Nuestros Productos</h2>
+
+            <div class="grid-productos">
+
+                
+                <article class="tarjeta-producto">
+
+                    <img src="imagenes/carne1.jpg"Carne de res de alta calidad">
+
+                    <h3>Carne Premium</h3>
+
+                    <p>
+                        Carne fresca producida en los llanos orientales.
+                    </p>
+
+                    <p class="precio">$35.000 / kg</p>
+
+                    <button>Cotizar ahora</button>
+
+                </article>
+
+               
+                <article class="tarjeta-producto">
+
+                    <img src="imagenes/arroz llanero.jpg" alt="Arroz blanco cultivado en Casanare">
+
+                    <h3>Arroz Llanero</h3>
+
+                    <p>
+                        Arroz de excelente calidad cultivado en Casanare.
+                    </p>
+
+                    <p class="precio">$8.000 / kg</p>
+
+                    <button>Cotizar ahora</button>
+
+                </article>
+
+               
+                <article class="tarjeta-producto">
+
+                    <img src="imagenes/lacteos.jpg" alt="Productos lácteos artesanales">
+
+                    <h3>Lácteos Artesanales</h3>
+
+                    <p>
+                        Quesos y productos lácteos frescos de la región.
+                    </p>
+
+                    <p class="precio">$18.000 / unidad</p>
+
+                    <button>Cotizar ahora</button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+       
+        <aside>
+
+            <h2>Dato Curioso</h2>
+
+            <p>
+                Casanare es una de las regiones ganaderas más importantes
+                de Colombia y aporta miles de toneladas de productos agrícolas
+                cada año.
+            </p>
+
+        </aside>
+
+        
+        <section id="cotizador">
+
+            <h2>Cotizador de Pedidos</h2>
+
+            <form id="formularioCotizador">
+
+                
+                <div class="campo">
+                    <label for="nombre">Nombre del cliente:</label>
+
+                    <input type="text" id="nombre" required>
+                </div>
+
+                
+                <div class="campo">
+
+                    <label for="producto">Producto:</label>
+
+                    <select id="producto">
+
+                        <option value="35000">
+                            Carne Premium
+                        </option>
+
+                        <option value="8000">
+                            Arroz Llanero
+                        </option>
+
+                        <option value="18000">
+                            Lácteos Artesanales
+                        </option>
+
+                    </select>
+
+                </div>
+
+                
+                <div class="campo">
+
+                    <label for="cantidad">Cantidad:</label>
+
+                    <input type="number" id="cantidad" min="1">
+
+                </div>
+
+                
+                <button type="submit" class="btn-principal">
+                    Calcular pedido
+                </button>
+
+            </form>
+
+            
+            <p id="mensajeError"></p>
+
+            
+            <div id="resultado"></div>
+
+        </section>
+
+    </main>
+
+    
+    <footer id="contacto">
+
+        <p>📍 Yopal, Casanare - Colombia</p>
+
+        <p>📞 +57 320 000 0000</p>
+
+        <p>
+            Síguenos en redes sociales:
+            Facebook | Instagram | WhatsApp
+        </p>
+
+        <p>
+            © <span id="anioActual"></span>
+            AgroCasanare Digital
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
